@@ -46,6 +46,25 @@ Visit the GitHub repository to **download the application and source code**:
 
 ---
 
+---
+
+## ⚠️ Legal Disclaimer
+
+This project is provided **for educational and technical purposes only**, to experiment and learn coding.
+I disclaim any responsibility for the use or content of downloaded files. These programs are intended for **personal use only**. **No copyrighted files are provided.**
+
+Some content may infringe copyright or raise ethical and legal issues. The user is **fully responsible** for how they use it and any legal consequences.
+
+The code is provided “as is” under the **MIT License**. The author provides no guarantees and cannot be held liable for software use.
+
+---
+
+## 📜 License
+
+This project is under the **[MIT License](LICENSE)**.
+
+---
+
 ## 🚀 Important Update: Meet MangaCV2!
 
 [**➡️ DOWNLOAD MANGACV2 – GitHub Repository**](https://github.com/romhackman/MangaCV2)
@@ -98,20 +117,5 @@ Your support means more than you can imagine. ❤️
 
 Thank you, everyone! ❤️
 
----
 
-## ⚠️ Legal Disclaimer
-
-This project is provided **for educational and technical purposes only**, to experiment and learn coding.
-I disclaim any responsibility for the use or content of downloaded files. These programs are intended for **personal use only**. **No copyrighted files are provided.**
-
-Some content may infringe copyright or raise ethical and legal issues. The user is **fully responsible** for how they use it and any legal consequences.
-
-The code is provided “as is” under the **MIT License**. The author provides no guarantees and cannot be held liable for software use.
-
----
-
-## 📜 License
-
-This project is under the **[MIT License](LICENSE)**.
 
