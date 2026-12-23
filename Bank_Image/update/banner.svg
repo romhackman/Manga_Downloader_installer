@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 256" width="100%" height="auto" role="img" aria-label="Manga has very low maintenance due to the new version; download MangaCV2 in C++, the successor scan downloader app">
+  <defs>
+    <linearGradient id="bgGradMangaCV2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="rgb(18, 18, 24)" />
+      <stop offset="100%" stop-color="rgb(28, 28, 38)" />
+    </linearGradient>
+
+    <linearGradient id="ctaGradMangaCV2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="rgb(70, 90, 180)" />
+      <stop offset="100%" stop-color="rgb(90, 115, 220)" />
+    </linearGradient>
+
+    <clipPath id="cardClipMangaCV2">
+      <rect x="8" y="8" width="724" height="240" rx="18" />
+    </clipPath>
+
+    <style>
+      .title-txt {
+        font: 700 22px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        fill: rgb(235, 235, 240);
+      }
+      .body-txt {
+        font: 400 13.5px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        fill: rgb(150, 150, 160);
+      }
+      .cta-txt {
+        font: 600 13px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        fill: rgb(235, 235, 240);
+      }
+      .badge-old-txt {
+        font: 700 11px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        fill: #000000;
+      }
+      .badge-new-txt {
+        font: 600 11px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        fill: rgb(50, 180, 100);
+      }
+      .meta-txt {
+        font: 600 10.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        fill: rgb(150, 150, 160);
+      }
+
+      @keyframes pulseBtn {
+        0%, 100% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.03);
+        }
+      }
+
+      @keyframes arrowDrop {
+        0%, 100% {
+          transform: translateY(0px);
+          opacity: 1;
+        }
+        50% {
+          transform: translateY(3px);
+          opacity: 0.75;
+        }
+      }
+
+      @keyframes dotBlink {
+        0%, 100% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 0.35;
+        }
+      }
+
+      @keyframes progressSweep {
+        0% {
+          width: 20px;
+        }
+        50% {
+          width: 122px;
+        }
+        100% {
+          width: 20px;
+        }
+      }
+
+      .btn-anim {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulseBtn 2.4s ease-in-out infinite;
+      }
+
+      .arrow-anim {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: arrowDrop 1.3s ease-in-out infinite;
+      }
+
+      .blink-anim {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: dotBlink 1.8s ease-in-out infinite;
+      }
+
+      .bar-anim {
+        animation: progressSweep 3s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClipMangaCV2)">
+    
+    <rect x="8" y="8" width="724" height="240" rx="18" fill="url(#bgGradMangaCV2)" />
+    <rect x="8" y="8" width="724" height="240" rx="18" fill="none" stroke="rgb(90, 90, 110)" stroke-width="1.5" />
+
+    
+    <g transform="translate(28, 30)">
+      <rect x="0" y="0" width="196" height="196" rx="12" fill="#fbbeaf" stroke="#E0CFC7" stroke-width="2" />
+
+      
+      <rect x="12" y="12" width="82" height="20" rx="5" fill="#E6A38C" />
+      <text x="53" y="26" text-anchor="middle" class="badge-old-txt">MANGA</text>
+      <circle cx="174" cy="22" r="6" fill="#D43F3A" class="blink-anim" />
+
+      
+      <rect x="12" y="42" width="172" height="26" rx="5" fill="#F5D1C1" stroke="#E0CFC7" stroke-width="1.2" />
+      <rect x="20" y="51" width="90" height="8" rx="4" fill="#000000" opacity="0.28" />
+      <rect x="122" y="47" width="54" height="16" rx="4" fill="#007ACC" />
+      <text x="149" y="58" text-anchor="middle" fill="#FFFFFF">SCAN</text>
+
+      
+      <rect x="12" y="78" width="172" height="74" rx="6" fill="#F5D1C1" stroke="#E0CFC7" stroke-width="1" />
+      <line x1="22" y1="96" x2="140" y2="96" stroke="#000000" stroke-width="3" stroke-linecap="round" opacity="0.35" />
+      <line x1="22" y1="114" x2="164" y2="114" stroke="#007ACC" stroke-width="3" stroke-linecap="round" opacity="0.65" />
+      <line x1="22" y1="132" x2="120" y2="132" stroke="#D43F3A" stroke-width="3" stroke-linecap="round" opacity="0.65" />
+
+      
+      <rect x="12" y="160" width="172" height="24" rx="5" fill="#E6A38C" opacity="0.88" />
+      <text x="98" y="176" text-anchor="middle" fill="#000000">LOW MAINTENANCE</text>
+    </g>
+
+    
+    <g transform="translate(240, 110)">
+      <circle cx="18" cy="18" r="18" fill="rgb(40, 40, 52)" stroke="rgb(90, 90, 110)" stroke-width="1.5" />
+      <path d="M11 18 H23 M19 13.5 L24.5 18 L19 22.5" fill="none" stroke="rgb(90, 115, 220)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+    
+    <g transform="translate(294, 30)">
+      
+      <rect x="0" y="0" width="272" height="24" rx="12" fill="rgb(40, 40, 52)" stroke="rgb(90, 90, 110)" stroke-width="1.2" />
+      <circle cx="14" cy="12" r="4" fill="rgb(50, 180, 100)" />
+      <text x="26" y="16" class="badge-new-txt">MANGACV2 (C++) IS THE NEW SUCCESSOR</text>
+
+      
+      <text x="0" y="54" class="title-txt">Download MangaCV2 now</text>
+
+      
+      <text x="0" y="79" class="body-txt">Manga has very low maintenance due to the new version.</text>
+      <text x="0" y="99" class="body-txt">This C++ project (MangaCV2) is the successor for scan downloads.</text>
+      <text x="0" y="119" class="body-txt">Download the new version for active updates and improvements.</text>
+
+      
+      <g transform="translate(0, 138)">
+        <g class="btn-anim">
+          <rect x="0" y="0" width="234" height="44" rx="10" fill="url(#ctaGradMangaCV2)" stroke="rgb(90, 115, 220)" stroke-width="1" />
+          <g transform="translate(18, 11)">
+            <path d="M7 2 V14 M3 10 L7 14 L11 10 M2 18 H12"
+                  fill="none"
+                  stroke="rgb(235, 235, 240)"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round" />
+          </g>
+          <text x="44" y="27" class="cta-txt">Download MangaCV2</text>
+        </g>
+      </g>
+
+      
+      <g transform="translate(250, 138)">
+        <rect x="0" y="0" width="146" height="44" rx="10" fill="rgb(28, 28, 38)" stroke="rgb(90, 90, 110)" stroke-width="1.2" />
+        <text x="12" y="17" class="meta-txt">C++ • MANGACV2</text>
+        <rect x="12" y="24" width="122" height="8" rx="4" fill="rgb(40, 40, 52)" />
+        <rect x="12" y="24" height="8" rx="4" fill="rgb(50, 180, 100)" class="bar-anim" />
+      </g>
+    </g>
+  </g>
+</svg>
